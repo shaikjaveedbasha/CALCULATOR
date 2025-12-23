@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.calculator {
+    background: #1a1a2e;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3),
+        0 0 0 1px rgba(255, 255, 255, 0.1);
+    max-width: 350px;
+    width: 100%;
+}
+
+/* Display Section */
+.display {
+    background: #16213e;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: right;
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.previous-operand {
+    color: #8b8b8b;
+    font-size: 1.1rem;
+    min-height: 24px;
+    margin-bottom: 8px;
+    word-wrap: break-word;
+}
+
+.current-operand {
+    color: #ffffff;
+    font-size: 2.5rem;
+    font-weight: 300;
+    word-wrap: break-word;
+    line-height: 1.2;
+}
+
+/* Button Grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    border: none;
+    padding: 20px;
+    font-size: 1.4rem;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background: #0f3460;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+/* Special Buttons */
+.btn-operator {
+    background: #e94560;
+}
+
+.btn-operator:hover {
+    background: #ff6b6b;
+}
+
+.btn-clear {
+    background: #ff6b6b;
+}
+
+.btn-clear:hover {
+    background: #ff8585;
+}
+
+.btn-delete {
+    background: #f39c12;
+}
+
+.btn-delete:hover {
+    background: #f5b041;
+}
+
+.btn-equals {
+    background: linear-gradient(135deg, #11998e, #38ef7d);
+}
+
+.btn-equals:hover {
+    background: linear-gradient(135deg, #38ef7d, #11998e);
+}
+
+/* Span Classes */
+.span-two {
+    grid-column: span 2;
+}
+
+/* Responsive Design */
+@media (max-width: 400px) {
+    .calculator {
+        padding: 15px;
+        border-radius: 15px;
+    }
+
+    .btn {
+        padding: 15px;
+        font-size: 1.2rem;
+    }
+
+    .current-operand {
+        font-size: 2rem;
+    }
+}
